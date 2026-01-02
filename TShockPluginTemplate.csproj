@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- DLL名（プラグイン名） -->
+    <AssemblyName>TShockPluginTemplate</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- TShock / Terraria 参照 -->
+    <!-- ここは「TShockサーバに入っているDLL」を参照するのが一番安全 -->
+    <Reference Include="TerrariaServer">
+      <HintPath>lib/TerrariaServer.dll</HintPath>
+    </Reference>
+
+    <Reference Include="TShockAPI">
+      <HintPath>lib/TShockAPI.dll</HintPath>
+    </Reference>
+
+    <Reference Include="OTAPI">
+      <HintPath>lib/OTAPI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
